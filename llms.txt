@@ -1,0 +1,32 @@
+# Harnam Khalsa — Open-Source AI & Developer Tools Hub
+
+> Official GitHub Pages developer portal and auto-syncing open-source catalog for **harnamkhalsa** (`https://github.com/harnamkhalsa`). Built for zero supply-chain bloat, local-first security, and open developer standards.
+
+- **Portal URL:** https://harnamkhalsa.github.io/
+- **GitHub Profile:** https://github.com/harnamkhalsa
+- **Sitemap:** https://harnamkhalsa.github.io/sitemap.xml
+- **Tracking / Telemetry:** None (0 tracker scripts, 0 cookies, 0 analytics beacons)
+
+## Flagship Project
+
+### HelixMCP (`v2.0.2`)
+- **Summary:** Universal, zero-dependency Pure-Go local MCP (Model Context Protocol) server (~11 MB RAM) connecting local codebases to Google Gemini Developer Mode, ChatGPT Connectors, Claude Integrations, Cursor, VS Code, and CLI AI agents in 10 seconds.
+- **Website & Documentation:** https://harnamkhalsa.github.io/HelixMCP/
+- **Source Code:** https://github.com/harnamkhalsa/HelixMCP
+- **Latest Release Binaries:** https://github.com/harnamkhalsa/HelixMCP/releases/latest
+- **License:** Apache-2.0
+- **Key Architecture:**
+  - Pure Go 1.27 standard library (`CGO_ENABLED=0`, 0 npm packages, 0 third-party Go modules)
+  - 5 free connection modes: Helix Cloud Relay, Self-Hosted Cloudflare Worker, GitHub Dev Tunnels, Cloudflare Quick Tunnel, Custom Cloudflare Domain
+  - Built-in OAuth 2.1 + PKCE (`S256`), RFC 9728 Protected Resource Metadata, RFC 8414 Authorization Server Metadata, and Dynamic Client Registration
+  - 14 MCP tools behind a strict symlink-safe `.env`/secret firewall and 30-step atomic LIFO undo stack
+
+## How This Portal Stays Up to Date
+
+This hub dynamically queries the public GitHub REST API (`https://api.github.com/users/harnamkhalsa/repos?sort=updated&per_page=50`) with a 5-minute `sessionStorage` cache and a manual live refresh control. Every newly published public repository under `harnamkhalsa` appears automatically with live stars, forks, license, topics, language pills, release links, and live site buttons — while keeping full SSR fallback HTML for immediate rendering and search indexing.
+
+## Engineering Principles
+
+1. **Zero Supply-Chain Bloat:** Favor standard-library runtimes, static single binaries, and minimal auditable dependencies.
+2. **Local-First Security & Privacy:** Loopback-bound local tooling, explicit permission boundaries, OAuth 2.1 + PKCE, and zero telemetry scripts.
+3. **Community-Driven Open Source:** Fork, inspect, report issues, and submit pull requests directly on GitHub.

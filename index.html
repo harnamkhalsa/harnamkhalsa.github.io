@@ -1,0 +1,2506 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Harnam Khalsa — Open-Source AI &amp; Developer Tools Hub</title>
+  <meta name="description" content="Explore open-source developer tools and AI infrastructure on GitHub, featuring HelixMCP — the zero-dependency Pure-Go MCP bridge for Gemini, ChatGPT &amp; Claude.">
+  <link rel="canonical" href="https://harnamkhalsa.github.io/">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Harnam Khalsa">
+  <meta name="theme-color" content="#060913" id="meta-theme-color">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="alternate" type="text/plain" title="LLMs Index" href="https://harnamkhalsa.github.io/llms.txt">
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="harnamkhalsa · Open-Source Lab">
+  <meta property="og:title" content="Harnam Khalsa — Open-Source AI &amp; Developer Tools Hub">
+  <meta property="og:description" content="Explore open-source developer tools and AI infrastructure on GitHub, featuring HelixMCP — the zero-dependency Pure-Go MCP bridge for Gemini, ChatGPT &amp; Claude.">
+  <meta property="og:url" content="https://harnamkhalsa.github.io/">
+  <meta property="og:image" content="https://harnamkhalsa.github.io/og-card.png">
+  <meta property="og:image:secure_url" content="https://harnamkhalsa.github.io/og-card.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Harnam Khalsa Open-Source AI and Developer Tools Hub featuring HelixMCP">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Harnam Khalsa — Open-Source AI &amp; Developer Tools Hub">
+  <meta name="twitter:description" content="Explore open-source developer tools and AI infrastructure on GitHub, featuring HelixMCP — the zero-dependency Pure-Go MCP bridge for Gemini, ChatGPT &amp; Claude.">
+  <meta name="twitter:image" content="https://harnamkhalsa.github.io/og-card.png">
+  <meta name="twitter:image:alt" content="Harnam Khalsa Open-Source AI and Developer Tools Hub featuring HelixMCP">
+
+  <!-- Zero-FOUC Theme Initialization -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("hk-theme");
+        var theme = saved === "light" || saved === "dark" ? saved : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+        var meta = document.getElementById("meta-theme-color");
+        if (meta) meta.setAttribute("content", theme === "light" ? "#f6f8fc" : "#060913");
+      } catch (_) {}
+    })();
+  </script>
+
+  <!-- Structured Data (@graph JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://harnamkhalsa.github.io/#website",
+        "url": "https://harnamkhalsa.github.io/",
+        "name": "Harnam Khalsa — Open-Source Lab",
+        "description": "Auto-syncing open-source developer hub and AI infrastructure catalog on GitHub.",
+        "publisher": { "@id": "https://harnamkhalsa.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://harnamkhalsa.github.io/#person",
+        "name": "Harnam Khalsa",
+        "alternateName": "harnamkhalsa",
+        "url": "https://github.com/harnamkhalsa",
+        "sameAs": [
+          "https://github.com/harnamkhalsa",
+          "https://harnamkhalsa.github.io/",
+          "https://harnamkhalsa.github.io/HelixMCP/"
+        ]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://harnamkhalsa.github.io/#profile",
+        "url": "https://harnamkhalsa.github.io/",
+        "name": "Harnam Khalsa — Open-Source Developer Profile",
+        "mainEntity": { "@id": "https://harnamkhalsa.github.io/#person" },
+        "isPartOf": { "@id": "https://harnamkhalsa.github.io/#website" }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://harnamkhalsa.github.io/#webpage",
+        "url": "https://harnamkhalsa.github.io/",
+        "name": "Harnam Khalsa — Open-Source AI & Developer Tools Hub",
+        "description": "Explore open-source developer tools and AI infrastructure on GitHub, featuring HelixMCP — the zero-dependency Pure-Go MCP bridge for Gemini, ChatGPT & Claude.",
+        "isPartOf": { "@id": "https://harnamkhalsa.github.io/#website" },
+        "about": { "@id": "https://harnamkhalsa.github.io/#person" },
+        "mainEntity": { "@id": "https://harnamkhalsa.github.io/#projects-list" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://harnamkhalsa.github.io/og-card.png",
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://harnamkhalsa.github.io/#projects-list",
+        "name": "Open-Source Projects by Harnam Khalsa",
+        "numberOfItems": 1,
+        "itemListOrder": "https://schema.org/ItemListOrderDescending",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://harnamkhalsa.github.io/HelixMCP/#software",
+              "name": "HelixMCP",
+              "alternateName": "HelixMCP Universal Local MCP Server",
+              "description": "Pure-Go zero-dependency universal local MCP server (~11 MB RAM) connecting local codebases to Google Gemini, ChatGPT, Claude, Cursor & VS Code with 5 free tunnel modes, OAuth 2.1 + PKCE, .env firewall, and 30-step atomic undo.",
+              "applicationCategory": "DeveloperApplication",
+              "applicationSubCategory": "AI Infrastructure / Model Context Protocol",
+              "operatingSystem": "Linux, macOS, Windows",
+              "programmingLanguage": "Go",
+              "softwareVersion": "2.0.2",
+              "license": "https://www.apache.org/licenses/LICENSE-2.0",
+              "url": "https://harnamkhalsa.github.io/HelixMCP/",
+              "codeRepository": "https://github.com/harnamkhalsa/HelixMCP",
+              "downloadUrl": "https://github.com/harnamkhalsa/HelixMCP/releases/latest",
+              "author": { "@id": "https://harnamkhalsa.github.io/#person" },
+              "keywords": "MCP, Model Context Protocol, Go, Golang, Gemini, ChatGPT, Claude, Cursor, VS Code, OAuth 2.1, Cloudflare Workers",
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #060913;
+      --bg-mesh-1: rgba(16, 185, 129, 0.14);
+      --bg-mesh-2: rgba(34, 211, 238, 0.10);
+      --bg-mesh-3: rgba(99, 102, 241, 0.16);
+      --grid-line: rgba(148, 163, 184, 0.045);
+      --nav-bg: rgba(6, 9, 19, 0.76);
+      --surface: #0b1120;
+      --surface-2: #0f172a;
+      --surface-hover: #131d33;
+      --surface-glass: rgba(11, 17, 32, 0.72);
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #8b9bb4;
+      --emerald: #34d399;
+      --emerald-strong: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.13);
+      --emerald-border: rgba(52, 211, 153, 0.30);
+      --cyan: #22d3ee;
+      --cyan-soft: rgba(34, 211, 238, 0.12);
+      --indigo: #818cf8;
+      --indigo-soft: rgba(129, 140, 248, 0.13);
+      --amber: #fbbf24;
+      --btn-primary-bg: #10b981;
+      --btn-primary-hover: #059669;
+      --btn-primary-text: #03150e;
+      --shadow-card: 0 18px 50px -24px rgba(0, 0, 0, 0.75);
+      --shadow-glow: 0 0 0 1px rgba(52, 211, 153, 0.18), 0 28px 80px -30px rgba(16, 185, 129, 0.28);
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 26px;
+      --max-w: 1220px;
+      --nav-h: 68px;
+      --font-sans: ui-sans-serif, "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    html[data-theme="light"] {
+      --bg: #f6f8fc;
+      --bg-mesh-1: rgba(16, 185, 129, 0.11);
+      --bg-mesh-2: rgba(6, 182, 212, 0.09);
+      --bg-mesh-3: rgba(99, 102, 241, 0.10);
+      --grid-line: rgba(15, 23, 42, 0.045);
+      --nav-bg: rgba(246, 248, 252, 0.84);
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --surface-hover: #f8fafc;
+      --surface-glass: rgba(255, 255, 255, 0.88);
+      --border: rgba(15, 23, 42, 0.10);
+      --border-strong: rgba(15, 23, 42, 0.20);
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+      --emerald: #047857;
+      --emerald-strong: #059669;
+      --emerald-soft: rgba(5, 150, 105, 0.10);
+      --emerald-border: rgba(5, 150, 105, 0.28);
+      --cyan: #0e7490;
+      --cyan-soft: rgba(14, 116, 144, 0.09);
+      --indigo: #4f46e5;
+      --indigo-soft: rgba(79, 70, 229, 0.09);
+      --amber: #b45309;
+      --btn-primary-bg: #059669;
+      --btn-primary-hover: #047857;
+      --btn-primary-text: #ffffff;
+      --shadow-card: 0 12px 34px -20px rgba(15, 23, 42, 0.18);
+      --shadow-glow: 0 0 0 1px rgba(5, 150, 105, 0.16), 0 24px 60px -28px rgba(15, 23, 42, 0.20);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      background-color: var(--bg);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+      position: relative;
+    }
+
+    /* Atmospheric Radial Aurora + Subtle Hairline Grid */
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .aurora-bg::before {
+      content: "";
+      position: absolute;
+      inset: -120px 0 auto 0;
+      height: 760px;
+      background:
+        radial-gradient(62% 58% at 18% 12%, var(--bg-mesh-1) 0%, transparent 65%),
+        radial-gradient(50% 52% at 52% 0%, var(--bg-mesh-2) 0%, transparent 68%),
+        radial-gradient(58% 60% at 86% 14%, var(--bg-mesh-3) 0%, transparent 66%);
+    }
+    .aurora-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      height: 680px;
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 10%, #000 30%, transparent 92%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 10%, #000 30%, transparent 92%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; color: inherit; }
+
+    :focus-visible {
+      outline: 2px solid var(--emerald-strong);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: -64px;
+      left: 16px;
+      z-index: 200;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--btn-primary-bg);
+      color: var(--btn-primary-text);
+      font-weight: 600;
+      font-size: 14px;
+      transition: top 0.16s ease;
+    }
+    .skip-link:focus { top: 14px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin-inline: auto;
+      padding-inline: clamp(20px, 4vw, 32px);
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Sticky Glass Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--nav-h);
+      background: var(--nav-bg);
+      backdrop-filter: blur(18px) saturate(150%);
+      -webkit-backdrop-filter: blur(18px) saturate(150%);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      display: block;
+    }
+    .brand-text {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      white-space: nowrap;
+    }
+    .brand-name {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand-sep {
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+    .brand-sub {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-links a {
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 0.15s ease, background 0.15s ease;
+    }
+    .nav-links a:hover {
+      color: var(--text);
+      background: var(--surface-2);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.14s ease, background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+    .btn-sm { padding: 7px 12px; font-size: 13px; }
+    .btn-lg { padding: 12px 20px; font-size: 14.5px; border-radius: 12px; }
+    .btn-primary {
+      background: var(--btn-primary-bg);
+      color: var(--btn-primary-text);
+      border-color: transparent;
+      box-shadow: 0 8px 24px -10px rgba(16, 185, 129, 0.55);
+    }
+    .btn-primary:hover { background: var(--btn-primary-hover); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-hover);
+      border-color: var(--emerald-border);
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--text-secondary);
+      border-color: var(--border);
+    }
+    .btn-ghost:hover {
+      background: var(--surface-2);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .icon-btn:hover {
+      color: var(--text);
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+    .icon-btn svg { width: 16px; height: 16px; }
+    .mobile-menu-btn { display: none; }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: var(--nav-h);
+      left: 0;
+      right: 0;
+      z-index: 95;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-card);
+      padding: 12px 20px 18px;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a {
+      padding: 11px 12px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+    .mobile-drawer a:hover {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    /* Sections */
+    main { position: relative; z-index: 1; }
+    .section {
+      padding-block: 96px;
+      scroll-margin-top: calc(var(--nav-h) + 16px);
+    }
+    .hero-section {
+      padding-top: 84px;
+      padding-bottom: 64px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 12px;
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+    .section-head-copy { max-width: 680px; }
+    .section-title {
+      margin: 0;
+      font-size: clamp(28px, 3.6vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+    .section-desc {
+      margin: 12px 0 0;
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* Hero */
+    .hero-inner {
+      max-width: 860px;
+      margin-inline: auto;
+      text-align: center;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin-bottom: 26px;
+    }
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald-strong);
+      box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.65);
+      animation: pulse 2.4s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55); }
+      70% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 5.4vw, 60px);
+      font-weight: 800;
+      letter-spacing: -0.038em;
+      line-height: 1.07;
+      text-wrap: balance;
+    }
+    .grad-text {
+      background: linear-gradient(120deg, var(--emerald) 0%, var(--cyan) 50%, var(--indigo) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-sub {
+      margin: 22px auto 0;
+      max-width: 680px;
+      font-size: clamp(16px, 2vw, 18.5px);
+      color: var(--text-muted);
+      line-height: 1.65;
+      text-wrap: pretty;
+    }
+    .hero-ctas {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+    .hero-standards {
+      margin-top: 22px;
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .std-chip {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-glass);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Hero Stats Bar */
+    .stats-grid {
+      margin-top: 52px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 980px;
+      margin-inline: auto;
+    }
+    .stat-card {
+      background: var(--surface-glass);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 18px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      min-width: 0;
+    }
+    .stat-val {
+      font-size: clamp(26px, 3vw, 32px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+    }
+    .stat-label {
+      margin-top: 6px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    /* Flagship Spotlight */
+    .spotlight-shell {
+      position: relative;
+      border-radius: var(--radius-xl);
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(52, 211, 153, 0.42), rgba(34, 211, 238, 0.22) 45%, rgba(129, 140, 248, 0.34));
+      box-shadow: var(--shadow-glow);
+    }
+    .spotlight {
+      border-radius: calc(var(--radius-xl) - 1px);
+      background: var(--surface);
+      padding: clamp(24px, 4vw, 44px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.9fr);
+      gap: clamp(24px, 3.6vw, 44px);
+      align-items: center;
+    }
+    .spotlight-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .badge-emerald {
+      background: var(--emerald-soft);
+      border-color: var(--emerald-border);
+      color: var(--emerald);
+    }
+    .badge-cyan {
+      background: var(--cyan-soft);
+      border-color: rgba(34, 211, 238, 0.28);
+      color: var(--cyan);
+    }
+    .badge-indigo {
+      background: var(--indigo-soft);
+      border-color: rgba(129, 140, 248, 0.30);
+      color: var(--indigo);
+    }
+    .spotlight-title {
+      margin: 0;
+      font-size: clamp(30px, 3.8vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.08;
+    }
+    .spotlight-tagline {
+      margin: 14px 0 0;
+      font-size: 16px;
+      color: var(--text-secondary);
+      line-height: 1.62;
+    }
+    .spec-row {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .spec-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 9px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    .spec-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--emerald-strong);
+      flex-shrink: 0;
+    }
+    .spotlight-actions {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+    .spotlight-actions .btn {
+      padding: 9px 13px;
+      font-size: 13px;
+    }
+    .spotlight-live-row {
+      margin-top: 18px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .spotlight-live-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .spotlight-live-item svg { width: 14px; height: 14px; }
+
+    /* Spotlight Visual Panel */
+    .arch-window {
+      border-radius: var(--radius-lg);
+      background: #050812;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      overflow: hidden;
+      color: #e2e8f0;
+      box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
+      min-width: 0;
+    }
+    html[data-theme="light"] .arch-window {
+      background: #0b1120;
+      border-color: rgba(15, 23, 42, 0.16);
+      box-shadow: 0 22px 48px -22px rgba(15, 23, 42, 0.32);
+    }
+    .arch-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+      background: rgba(15, 23, 42, 0.85);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: #94a3b8;
+    }
+    .win-dots { display: inline-flex; gap: 6px; }
+    .win-dots span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(148, 163, 184, 0.28);
+    }
+    .win-dots span:nth-child(1) { background: rgba(248, 113, 113, 0.75); }
+    .win-dots span:nth-child(2) { background: rgba(251, 191, 36, 0.75); }
+    .win-dots span:nth-child(3) { background: rgba(52, 211, 153, 0.8); }
+    .arch-addr {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #34d399;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .arch-body { padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+    .term-block {
+      margin: 0;
+      padding: 14px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.65;
+      color: #cbd5e1;
+      overflow-x: auto;
+    }
+    .t-prompt { color: #34d399; font-weight: 600; }
+    .t-key { color: #38bdf8; }
+    .t-ok { color: #34d399; }
+    .t-dim { color: #94a3b8; }
+    .arch-pills {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .arch-mini {
+      padding: 10px;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      min-width: 0;
+    }
+    .arch-mini-val {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+    .arch-mini-lbl {
+      margin-top: 2px;
+      font-size: 11px;
+      color: #94a3b8;
+    }
+    .client-strip {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 4px;
+    }
+    .client-chip {
+      padding: 4px 9px;
+      border-radius: 7px;
+      background: rgba(52, 211, 153, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.22);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #a7f3d0;
+    }
+
+    /* Projects Catalog Controls */
+    .sync-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      max-width: 100%;
+    }
+    .sync-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald-strong);
+      flex-shrink: 0;
+    }
+    .sync-dot.warn { background: var(--amber); }
+    .sync-dot.loading {
+      background: var(--cyan);
+      animation: pulse 1.2s infinite;
+    }
+
+    .catalog-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1 1 300px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      height: 44px;
+      padding: 0 58px 0 42px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-size: 14px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .search-input::placeholder { color: var(--text-muted); }
+    .search-input:focus {
+      outline: none;
+      border-color: var(--emerald-strong);
+      box-shadow: 0 0 0 3px var(--emerald-soft);
+    }
+    .kbd-hint {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      pointer-events: none;
+    }
+    .search-clear {
+      display: none;
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      border: none;
+      background: var(--surface-2);
+      color: var(--text-secondary);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      line-height: 1;
+    }
+    .search-wrap.has-value .search-clear { display: inline-flex; }
+    .search-wrap.has-value .kbd-hint { display: none; }
+
+    .sort-select {
+      height: 44px;
+      padding: 0 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 500;
+      min-width: 0;
+      max-width: 100%;
+      cursor: pointer;
+    }
+    .refresh-btn { height: 44px; }
+    .refresh-btn.spinning svg { animation: spin 0.85s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .filters-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .pills-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      min-width: 0;
+    }
+    .filter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+    .filter-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+    .filter-pill.active {
+      background: var(--emerald-soft);
+      border-color: var(--emerald-border);
+      color: var(--emerald);
+    }
+    .lang-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .pill-count {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      opacity: 0.78;
+    }
+    .results-meta {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .api-notice {
+      display: none;
+      margin-bottom: 20px;
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      color: var(--text-secondary);
+      font-size: 13.5px;
+    }
+    .api-notice.visible { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .api-notice a { color: var(--emerald); font-weight: 600; text-decoration: underline; }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+    .projects-grid.grid-3col {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .repo-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.16s ease, border-color 0.18s ease, background 0.18s ease;
+      min-width: 0;
+    }
+    .repo-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--emerald-border);
+      background: var(--surface-hover);
+    }
+    .repo-card.featured-card {
+      border-color: var(--emerald-border);
+    }
+    .repo-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .repo-title-wrap { min-width: 0; }
+    .repo-name-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .repo-name {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      overflow-wrap: anywhere;
+    }
+    .repo-name a:hover { color: var(--emerald); }
+    .repo-lang {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      flex-shrink: 0;
+    }
+    .repo-desc {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.62;
+      overflow-wrap: anywhere;
+    }
+    .repo-topics {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .topic-pill {
+      padding: 3px 9px;
+      border-radius: 7px;
+      background: var(--indigo-soft);
+      border: 1px solid rgba(129, 140, 248, 0.22);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--indigo);
+    }
+    .repo-metrics {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .metric-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .metric-item svg { width: 14px; height: 14px; flex-shrink: 0; }
+    .repo-actions {
+      margin-top: auto;
+      padding-top: 18px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Auto-Sync Future Slot Card (visible when < 3 projects & unfiltered) */
+    .future-slot {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: transparent;
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      min-width: 0;
+    }
+    .future-slot-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald);
+      margin-bottom: 16px;
+    }
+    .future-slot-icon svg { width: 20px; height: 20px; }
+    .future-slot h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .future-slot p {
+      margin: 10px 0 18px;
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .code-inline {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      overflow-wrap: anywhere;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 56px 24px;
+      border-radius: var(--radius-lg);
+      border: 1px dashed var(--border-strong);
+      background: var(--surface);
+    }
+    .empty-state h3 { margin: 0 0 8px; font-size: 18px; }
+    .empty-state p { margin: 0 0 18px; color: var(--text-muted); font-size: 14.5px; }
+
+    /* Engineering Principles */
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .principle-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow-card);
+      min-width: 0;
+    }
+    .principle-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald);
+      margin-bottom: 4px;
+    }
+    .principle-icon.cyan {
+      background: var(--cyan-soft);
+      border-color: rgba(34, 211, 238, 0.28);
+      color: var(--cyan);
+    }
+    .principle-icon.indigo {
+      background: var(--indigo-soft);
+      border-color: rgba(129, 140, 248, 0.28);
+      color: var(--indigo);
+    }
+    .principle-icon svg { width: 20px; height: 20px; }
+    .principle-card h3 {
+      margin: 0;
+      font-size: 18.5px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .principle-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* Contribute Banner */
+    .cta-banner {
+      border-radius: var(--radius-xl);
+      padding: clamp(32px, 5vw, 56px);
+      background:
+        radial-gradient(60% 120% at 15% 0%, var(--bg-mesh-1) 0%, transparent 65%),
+        radial-gradient(60% 120% at 85% 100%, var(--bg-mesh-3) 0%, transparent 65%),
+        var(--surface);
+      border: 1px solid var(--border-strong);
+      text-align: center;
+      box-shadow: var(--shadow-card);
+    }
+    .cta-banner h2 {
+      margin: 0;
+      font-size: clamp(26px, 3.6vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+    .cta-banner p {
+      margin: 14px auto 0;
+      max-width: 600px;
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+    .cta-actions {
+      margin-top: 28px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Footer */
+    .footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid var(--border);
+      padding-block: 36px;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .footer-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .footer-links a:hover { color: var(--text); }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1024px) {
+      .projects-grid.grid-3col { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .spotlight { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 860px) {
+      .nav-links { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+      .brand-sep, .brand-sub { display: none; }
+      .principles-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 720px) {
+      .section { padding-block: 64px; }
+      .hero-section { padding-top: 56px; padding-bottom: 48px; }
+      .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 40px; }
+      .projects-grid, .projects-grid.grid-3col { grid-template-columns: minmax(0, 1fr); }
+      .arch-pills { grid-template-columns: minmax(0, 1fr); }
+      .term-block { font-size: 10.5px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; }
+      .catalog-toolbar { flex-direction: column; align-items: stretch; }
+      .search-wrap { flex: none; width: 100%; }
+      .sort-select, .refresh-btn { width: 100%; justify-content: center; }
+      .nav-gh-label { display: none; }
+      .search-input, .sort-select { font-size: 16px; }
+      .kbd-hint { display: none; }
+      .spotlight-actions .btn, .hero-ctas .btn, .cta-actions .btn { width: 100%; padding: 11px 16px; font-size: 14px; }
+      .repo-actions .btn { flex: 1 1 auto; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      .navbar, .aurora-bg, .catalog-toolbar, .filters-row, .mobile-drawer { display: none !important; }
+      body { background: #ffffff; color: #000000; }
+      .repo-card, .spotlight, .principle-card, .stat-card { box-shadow: none; border-color: #cbd5e1; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="aurora-bg" aria-hidden="true"></div>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="harnamkhalsa Open-Source Lab home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0b1020"/>
+          <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#hkBrandGrad)" stroke-width="2.5" stroke-opacity="0.9"/>
+          <path d="M19 20v24M45 20v24M19 32h26" stroke="url(#hkBrandGrad)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="32" cy="20" r="3.5" fill="#22d3ee"/>
+          <circle cx="32" cy="44" r="3.5" fill="#10b981"/>
+          <defs>
+            <linearGradient id="hkBrandGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#34d399"/>
+              <stop offset="0.52" stop-color="#22d3ee"/>
+              <stop offset="1" stop-color="#818cf8"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">harnamkhalsa</span>
+          <span class="brand-sep" aria-hidden="true">&middot;</span>
+          <span class="brand-sub">Open-Source Lab</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#featured">Featured</a>
+        <a href="#projects">All Projects</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#contribute">Contribute</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/harnamkhalsa" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="Open GitHub Profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span class="nav-gh-label">GitHub Profile</span>
+        </a>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="#featured">Featured</a>
+    <a href="#projects">All Projects</a>
+    <a href="#philosophy">Philosophy</a>
+    <a href="#contribute">Contribute</a>
+    <a href="https://github.com/harnamkhalsa" target="_blank" rel="noopener noreferrer">GitHub Profile &rarr;</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="section hero-section">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open-Source Lab &middot; Auto-Synced with GitHub</span>
+          </div>
+
+          <h1>Open-source developer tools built for <span class="grad-text">speed, privacy, and zero bloat.</span></h1>
+
+          <p class="hero-sub">
+            Self-owned software shipped as pure static binaries with zero supply-chain bloat.
+            Engineered around open protocols&mdash;MCP, OAuth&nbsp;2.1, and Cloudflare Edge&mdash;with zero trackers, zero hidden lock-in, and full source transparency.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>Browse All Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+            <a href="https://harnamkhalsa.github.io/HelixMCP/" class="btn btn-secondary btn-lg">
+              <span>Explore HelixMCP</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-standards" aria-label="Supported open standards">
+            <span>Built on open standards:</span>
+            <span class="std-chip">MCP</span>
+            <span class="std-chip">OAuth 2.1 + PKCE</span>
+            <span class="std-chip">Cloudflare Edge</span>
+            <span class="std-chip">Pure Go Stdlib</span>
+          </div>
+        </div>
+
+        <div class="stats-grid" role="list" aria-label="Repository metrics">
+          <div class="stat-card" role="listitem">
+            <div class="stat-val" id="stat-repos">2</div>
+            <div class="stat-label">Public Repositories</div>
+          </div>
+          <div class="stat-card" role="listitem">
+            <div class="stat-val" id="stat-stars">0</div>
+            <div class="stat-label">GitHub Stars</div>
+          </div>
+          <div class="stat-card" role="listitem">
+            <div class="stat-val">100%</div>
+            <div class="stat-label">Open Source</div>
+          </div>
+          <div class="stat-card" role="listitem">
+            <div class="stat-val">0</div>
+            <div class="stat-label">Tracker Scripts</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Spotlight Banner -->
+    <section id="featured" class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="spotlight-shell">
+          <article class="spotlight">
+            <div>
+              <div class="spotlight-meta">
+                <span class="badge badge-emerald">Featured Project</span>
+                <span class="badge badge-cyan">v2.0.2</span>
+                <span class="badge badge-indigo">Apache-2.0</span>
+              </div>
+
+              <h2 id="featured-heading" class="spotlight-title">HelixMCP</h2>
+              <p class="spotlight-tagline">
+                Universal Pure-Go Local MCP Server for Gemini, ChatGPT, Claude, Cursor &amp; VS&nbsp;Code &mdash; connect local codebases in 10 seconds with built-in OAuth&nbsp;2.1, a strict <span class="code-inline">.env</span> firewall, and 30-step atomic undo.
+              </p>
+
+              <div class="spec-row" aria-label="Key specifications">
+                <span class="spec-chip"><span class="spec-dot" aria-hidden="true"></span>~11 MB RAM</span>
+                <span class="spec-chip"><span class="spec-dot" aria-hidden="true"></span>0 npm Dependencies</span>
+                <span class="spec-chip"><span class="spec-dot" aria-hidden="true"></span>5 Free Tunnel Modes</span>
+                <span class="spec-chip"><span class="spec-dot" aria-hidden="true"></span>14 MCP Tools</span>
+                <span class="spec-chip"><span class="spec-dot" aria-hidden="true"></span>Pure Go 1.27</span>
+              </div>
+
+              <div class="spotlight-actions">
+                <a href="https://harnamkhalsa.github.io/HelixMCP/" class="btn btn-primary">
+                  <span>Explore HelixMCP Website</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </a>
+                <a href="https://github.com/harnamkhalsa/HelixMCP/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+                  <span>Download Latest Release</span>
+                </a>
+                <a href="https://github.com/harnamkhalsa/HelixMCP" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                  <span>GitHub Source</span>
+                </a>
+              </div>
+
+              <div class="spotlight-live-row" aria-label="HelixMCP live repository stats">
+                <span class="spotlight-live-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <span id="spotlight-stars">0 stars</span>
+                </span>
+                <span class="spotlight-live-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9M12 13v2"/></svg>
+                  <span id="spotlight-forks">0 forks</span>
+                </span>
+                <span class="spotlight-live-item">
+                  <span class="lang-dot" style="background:#00ADD8" aria-hidden="true"></span>
+                  <span>Go &middot; Static Binary</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="arch-window" aria-label="HelixMCP runtime preview">
+              <div class="arch-bar">
+                <div class="win-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="arch-addr">127.0.0.1:39400 &middot; LOOPBACK</div>
+              </div>
+              <div class="arch-body">
+                <pre class="term-block"><code><span class="t-prompt">$</span> helixmcp serve
+<span class="t-ok">&#x2713;</span> <span class="t-key">runtime</span>   Pure Go 1.27 &middot; CGO_ENABLED=0
+<span class="t-ok">&#x2713;</span> <span class="t-key">memory</span>    11.2 MB idle &middot; 0 npm packages
+<span class="t-ok">&#x2713;</span> <span class="t-key">auth</span>      OAuth 2.1 + PKCE (RFC 9728 / 8414)
+<span class="t-ok">&#x2713;</span> <span class="t-key">firewall</span>  .env &amp; key blocking + 30-step undo
+<span class="t-ok">&#x2713;</span> <span class="t-key">tunnels</span>   Cloud Relay &middot; Worker &middot; DevTunnel &middot; CF</code></pre>
+
+                <div class="arch-pills">
+                  <div class="arch-mini">
+                    <div class="arch-mini-val">14 Tools</div>
+                    <div class="arch-mini-lbl">Read, Edit, Diff, Undo</div>
+                  </div>
+                  <div class="arch-mini">
+                    <div class="arch-mini-val">5 Modes</div>
+                    <div class="arch-mini-lbl">Free HTTPS Tunnels</div>
+                  </div>
+                  <div class="arch-mini">
+                    <div class="arch-mini-val">6 Builds</div>
+                    <div class="arch-mini-lbl">Linux, macOS, Win</div>
+                  </div>
+                </div>
+
+                <div class="client-strip" aria-label="Compatible AI clients">
+                  <span class="client-chip">Gemini</span>
+                  <span class="client-chip">ChatGPT</span>
+                  <span class="client-chip">Claude</span>
+                  <span class="client-chip">Cursor</span>
+                  <span class="client-chip">VS Code</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Auto-Syncing Projects Catalog -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <div class="eyebrow">Live GitHub Catalog</div>
+            <h2 id="projects-heading" class="section-title">All Open-Source Projects</h2>
+            <p class="section-desc">
+              Automatically discovered from <a href="https://github.com/harnamkhalsa?tab=repositories" target="_blank" rel="noopener noreferrer" style="color:var(--emerald);text-decoration:underline;text-underline-offset:3px">github.com/harnamkhalsa</a>. Every new public repository ships here live with stars, forks, topics, licenses, and docs&mdash;zero manual editing required.
+            </p>
+          </div>
+          <div class="sync-badge" id="sync-status" aria-live="polite">
+            <span class="sync-dot" id="sync-dot" aria-hidden="true"></span>
+            <span id="sync-text">Snapshot ready &middot; syncing with GitHub&hellip;</span>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="search-wrap" id="search-wrap">
+            <label for="project-search" class="sr-only">Filter projects by name, topic, or language</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="project-search" class="search-input" type="search" autocomplete="off" spellcheck="false" placeholder="Filter projects by name, topic, or language...">
+            <span class="kbd-hint" aria-hidden="true">/</span>
+            <button type="button" id="search-clear" class="search-clear" aria-label="Clear search">&times;</button>
+          </div>
+
+          <label for="project-sort" class="sr-only">Sort repositories</label>
+          <select id="project-sort" class="sort-select">
+            <option value="updated">Sort: Recently Updated</option>
+            <option value="stars">Sort: Most Stars</option>
+            <option value="name">Sort: Name (A&ndash;Z)</option>
+          </select>
+
+          <button type="button" id="refresh-btn" class="btn btn-secondary refresh-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+            <span>Refresh Live from GitHub</span>
+          </button>
+        </div>
+
+        <div class="filters-row">
+          <div class="pills-group" id="language-pills" role="group" aria-label="Filter by language">
+            <button type="button" class="filter-pill active" data-lang="all" aria-pressed="true">
+              <span>All</span>
+              <span class="pill-count">1</span>
+            </button>
+            <button type="button" class="filter-pill" data-lang="go" aria-pressed="false">
+              <span class="lang-dot" style="background:#00ADD8" aria-hidden="true"></span>
+              <span>Go</span>
+              <span class="pill-count">1</span>
+            </button>
+          </div>
+          <div class="pills-group">
+            <button type="button" id="toggle-forks" class="filter-pill" aria-pressed="false" hidden>
+              <span>Show forks</span>
+              <span class="pill-count" id="fork-count">0</span>
+            </button>
+            <span class="results-meta" id="results-meta" aria-live="polite">Showing 1 of 1 project</span>
+          </div>
+        </div>
+
+        <div id="api-notice" class="api-notice" role="status">
+          <span id="api-notice-text"></span>
+          <a href="https://github.com/harnamkhalsa?tab=repositories" target="_blank" rel="noopener noreferrer">Open on GitHub &rarr;</a>
+        </div>
+
+        <!-- SSR Static Fallback Grid: Full crawlable content at 0ms, enhanced live via GitHub API -->
+        <div id="projects-grid" class="projects-grid">
+          <article class="repo-card featured-card" data-repo="HelixMCP">
+            <div class="repo-top">
+              <div class="repo-title-wrap">
+                <div class="repo-name-row">
+                  <h3 class="repo-name">
+                    <a href="https://github.com/harnamkhalsa/HelixMCP" target="_blank" rel="noopener noreferrer">HelixMCP</a>
+                  </h3>
+                  <span class="badge badge-emerald">Featured</span>
+                </div>
+              </div>
+              <span class="repo-lang">
+                <span class="lang-dot" style="background:#00ADD8" aria-hidden="true"></span>
+                <span>Go</span>
+              </span>
+            </div>
+
+            <p class="repo-desc">
+              Pure-Go zero-dependency universal local MCP server connecting codebases to Google Gemini, ChatGPT, Claude, Cursor &amp; VS Code in 10s &mdash; free Cloudflare Worker relay, .env firewall &amp; 30-step undo.
+            </p>
+
+            <div class="repo-topics" aria-label="Repository topics">
+              <span class="topic-pill">mcp</span>
+              <span class="topic-pill">mcp-server</span>
+              <span class="topic-pill">golang</span>
+              <span class="topic-pill">ai-agents</span>
+              <span class="topic-pill">oauth2</span>
+            </div>
+
+            <div class="repo-metrics">
+              <span class="metric-item" title="Stars">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span>0</span>
+              </span>
+              <span class="metric-item" title="Forks">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9M12 13v2"/></svg>
+                <span>0</span>
+              </span>
+              <span class="metric-item" title="License">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M5 8h14M6 8l-3 6a3 3 0 0 0 6 0L6 8Zm12 0-3 6a3 3 0 0 0 6 0l-3-6Z"/></svg>
+                <span>Apache-2.0</span>
+              </span>
+              <span class="metric-item">Updated Dec 21, 2026</span>
+            </div>
+
+            <div class="repo-actions">
+              <a href="https://harnamkhalsa.github.io/HelixMCP/" class="btn btn-primary btn-sm">Live Site / Docs</a>
+              <a href="https://github.com/harnamkhalsa/HelixMCP/releases" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Releases</a>
+              <a href="https://github.com/harnamkhalsa/HelixMCP" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">View Source &rarr;</a>
+            </div>
+          </article>
+
+          <aside class="future-slot" aria-label="Automatic repository sync slot">
+            <div class="future-slot-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </div>
+            <h3>More open-source tools appear here automatically</h3>
+            <p>
+              This catalog pulls live metadata from <span class="code-inline">api.github.com/<wbr>users/<wbr>harnamkhalsa/<wbr>repos</span> and caches for 5&nbsp;minutes. Publish a new public repository on GitHub and it renders in this grid with zero HTML edits.
+            </p>
+            <div>
+              <a href="https://github.com/harnamkhalsa?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">View All on GitHub &rarr;</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Principles -->
+    <section id="philosophy" class="section" aria-labelledby="philosophy-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <div class="eyebrow">Engineering Principles</div>
+            <h2 id="philosophy-heading" class="section-title">How every project in this lab is built</h2>
+            <p class="section-desc">
+              Small, auditable, fast tools outlast bloated frameworks. Every repository follows three non-negotiable standards.
+            </p>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3>Zero Supply-Chain Bloat</h3>
+            <p>
+              Standard-library runtimes, static single binaries, and minimal auditable dependencies. Fast downloads, tiny memory footprints, and reproducible SHA-256 releases without hundreds of transitive packages.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-icon cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Local-First Security &amp; Privacy</h3>
+            <p>
+              Loopback-bound local consoles, secret-blocking firewalls, OAuth&nbsp;2.1 + PKCE auth, zero cookies, zero analytics beacons, and zero hidden telemetry leaving your machine.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-icon indigo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg>
+            </div>
+            <h3>Community-Driven Open Source</h3>
+            <p>
+              Fork, inspect every line, self-host on free tiers, report edge cases, and submit pull requests. Open standards and permissive licenses keep every tool yours to build upon together.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contribute CTA -->
+    <section id="contribute" class="section" aria-labelledby="contribute-heading">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="eyebrow">Fork, PR &amp; Build Together</div>
+          <h2 id="contribute-heading">Ship cleaner open-source tools with us</h2>
+          <p>
+            Found a bug, want support for a new AI client or tunnel mode, or exploring a pure-Go utility? Star the repositories, open an issue, or send a pull request on GitHub.
+          </p>
+          <div class="cta-actions">
+            <a href="https://github.com/harnamkhalsa" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+              <span>Follow on GitHub</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://github.com/harnamkhalsa/HelixMCP/issues" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              <span>Open an Issue</span>
+            </a>
+            <a href="https://github.com/harnamkhalsa/HelixMCP/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">
+              <span>Latest Releases</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong style="color:var(--text)">harnamkhalsa</strong>
+        <span>&middot;</span>
+        <span>Open-Source Lab</span>
+        <span>&middot;</span>
+        <span>0 tracker scripts</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/harnamkhalsa" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://harnamkhalsa.github.io/HelixMCP/">HelixMCP</a>
+        <a href="https://github.com/harnamkhalsa/HelixMCP/releases/latest" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="./sitemap.xml">sitemap.xml</a>
+        <a href="./robots.txt">robots.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var GITHUB_USER = "harnamkhalsa";
+      var PORTAL_REPO = "harnamkhalsa.github.io";
+      var API_URL = "https://api.github.com/users/" + GITHUB_USER + "/repos?sort=updated&per_page=50";
+      var CACHE_KEY = "hk_github_repos_v1";
+      var CACHE_TTL_MS = 5 * 60 * 1000;
+
+      var LANG_COLORS = {
+        Go: "#00ADD8",
+        TypeScript: "#3178c6",
+        JavaScript: "#f1e05a",
+        Python: "#3572A5",
+        Rust: "#dea584",
+        Shell: "#89e051",
+        HTML: "#e34c26",
+        CSS: "#663399",
+        Dart: "#00B4AB",
+        C: "#555555",
+        "C++": "#f34b7d",
+        Java: "#b07219",
+        Kotlin: "#A97BFF",
+        Swift: "#F05138",
+        Ruby: "#701516",
+        Zig: "#ec915c",
+        Dockerfile: "#384d54",
+        Makefile: "#427819"
+      };
+
+      var REPO_OVERRIDES = {
+        helixmcp: {
+          licenseLabel: "Apache-2.0",
+          featured: true,
+          homepage: "https://harnamkhalsa.github.io/HelixMCP/"
+        }
+      };
+
+      var FALLBACK_REPOS = [
+        {
+          name: "HelixMCP",
+          full_name: "harnamkhalsa/HelixMCP",
+          description: "Pure-Go zero-dependency universal local MCP server connecting codebases to Google Gemini, ChatGPT, Claude, Cursor & VS Code in 10s — free Cloudflare Worker relay, .env firewall & 30-step undo.",
+          homepage: "https://harnamkhalsa.github.io/HelixMCP/",
+          html_url: "https://github.com/harnamkhalsa/HelixMCP",
+          language: "Go",
+          stargazers_count: 0,
+          forks_count: 0,
+          license: { spdx_id: "Apache-2.0", name: "Apache License 2.0" },
+          topics: ["mcp", "mcp-server", "golang", "ai-agents", "oauth2", "gemini", "chatgpt", "claude"],
+          updated_at: "2026-12-21T16:00:28Z",
+          pushed_at: "2026-12-21T15:47:14Z",
+          fork: false,
+          archived: false,
+          private: false
+        }
+      ];
+
+      var state = {
+        allPublicRepos: FALLBACK_REPOS.slice(),
+        repos: FALLBACK_REPOS.slice(),
+        search: "",
+        lang: "all",
+        sort: "updated",
+        showForks: false,
+        usingFallback: true,
+        fetchedAt: null
+      };
+
+      var els = {
+        grid: document.getElementById("projects-grid"),
+        pills: document.getElementById("language-pills"),
+        searchWrap: document.getElementById("search-wrap"),
+        searchInput: document.getElementById("project-search"),
+        searchClear: document.getElementById("search-clear"),
+        sortSelect: document.getElementById("project-sort"),
+        refreshBtn: document.getElementById("refresh-btn"),
+        toggleForks: document.getElementById("toggle-forks"),
+        forkCount: document.getElementById("fork-count"),
+        resultsMeta: document.getElementById("results-meta"),
+        syncDot: document.getElementById("sync-dot"),
+        syncText: document.getElementById("sync-text"),
+        apiNotice: document.getElementById("api-notice"),
+        apiNoticeText: document.getElementById("api-notice-text"),
+        statRepos: document.getElementById("stat-repos"),
+        statStars: document.getElementById("stat-stars"),
+        spotlightStars: document.getElementById("spotlight-stars"),
+        spotlightForks: document.getElementById("spotlight-forks"),
+        themeToggle: document.getElementById("theme-toggle"),
+        sunIcon: document.getElementById("theme-icon-sun"),
+        moonIcon: document.getElementById("theme-icon-moon"),
+        mobileBtn: document.getElementById("mobile-menu-btn"),
+        mobileDrawer: document.getElementById("mobile-drawer")
+      };
+
+      function safeUrl(raw, allowedPrefix) {
+        if (typeof raw !== "string") return "";
+        var trimmed = raw.trim();
+        if (!trimmed) return "";
+        try {
+          var parsed = new URL(trimmed);
+          if (parsed.protocol !== "https:" && parsed.protocol !== "http:") return "";
+          if (allowedPrefix && parsed.href.indexOf(allowedPrefix) !== 0) return "";
+          return parsed.href;
+        } catch (_) {
+          return "";
+        }
+      }
+
+      function el(tag, attrs, text) {
+        var node = document.createElement(tag);
+        if (attrs) {
+          Object.keys(attrs).forEach(function (k) {
+            if (attrs[k] === undefined || attrs[k] === null || attrs[k] === false) return;
+            node.setAttribute(k, attrs[k] === true ? "" : String(attrs[k]));
+          });
+        }
+        if (text !== undefined && text !== null) node.textContent = String(text);
+        return node;
+      }
+
+      function svgIcon(type) {
+        var NS = "http://www.w3.org/2000/svg";
+        var svg = document.createElementNS(NS, "svg");
+        svg.setAttribute("viewBox", "0 0 24 24");
+        svg.setAttribute("fill", "none");
+        svg.setAttribute("stroke", "currentColor");
+        svg.setAttribute("stroke-width", "2");
+        svg.setAttribute("stroke-linecap", "round");
+        svg.setAttribute("stroke-linejoin", "round");
+        svg.setAttribute("aria-hidden", "true");
+
+        function add(tag, attrs) {
+          var child = document.createElementNS(NS, tag);
+          Object.keys(attrs).forEach(function (k) { child.setAttribute(k, attrs[k]); });
+          svg.appendChild(child);
+        }
+
+        if (type === "star") {
+          add("polygon", { points: "12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" });
+        } else if (type === "fork") {
+          add("circle", { cx: "12", cy: "18", r: "3" });
+          add("circle", { cx: "6", cy: "6", r: "3" });
+          add("circle", { cx: "18", cy: "6", r: "3" });
+          add("path", { d: "M18 9v2a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9M12 13v2" });
+        } else if (type === "license") {
+          add("path", { d: "M12 3v18M5 8h14M6 8l-3 6a3 3 0 0 0 6 0L6 8Zm12 0-3 6a3 3 0 0 0 6 0l-3-6Z" });
+        } else if (type === "plus") {
+          add("path", { d: "M12 5v14M5 12h14" });
+        }
+        return svg;
+      }
+
+      function sanitizeRepo(r) {
+        if (!r || typeof r !== "object" || !r.name) return null;
+        return {
+          name: String(r.name),
+          full_name: String(r.full_name || (GITHUB_USER + "/" + r.name)),
+          description: r.description ? String(r.description) : "",
+          homepage: safeUrl(r.homepage || ""),
+          html_url: safeUrl(r.html_url || "", "https://github.com/"),
+          language: r.language ? String(r.language) : "",
+          stargazers_count: Number.isFinite(Number(r.stargazers_count)) ? Math.max(0, Math.floor(Number(r.stargazers_count))) : 0,
+          forks_count: Number.isFinite(Number(r.forks_count)) ? Math.max(0, Math.floor(Number(r.forks_count))) : 0,
+          license: r.license && typeof r.license === "object"
+            ? { spdx_id: String(r.license.spdx_id || ""), name: String(r.license.name || "") }
+            : null,
+          topics: Array.isArray(r.topics) ? r.topics.map(String).filter(Boolean).slice(0, 12) : [],
+          updated_at: String(r.pushed_at || r.updated_at || ""),
+          fork: Boolean(r.fork),
+          archived: Boolean(r.archived),
+          private: Boolean(r.private)
+        };
+      }
+
+      function getLicenseLabel(repo) {
+        var override = REPO_OVERRIDES[repo.name.toLowerCase()];
+        if (repo.license && repo.license.spdx_id && repo.license.spdx_id !== "NOASSERTION") {
+          return repo.license.spdx_id;
+        }
+        if (override && override.licenseLabel) return override.licenseLabel;
+        if (repo.license && repo.license.name && repo.license.name !== "Other") {
+          return repo.license.name;
+        }
+        return repo.license ? "Custom License" : "Open Source";
+      }
+
+      function getLangColor(lang) {
+        return LANG_COLORS[lang] || "#34d399";
+      }
+
+      function formatRelativeDate(isoStr) {
+        if (!isoStr) return "Recently updated";
+        var ms = Date.parse(isoStr);
+        if (Number.isNaN(ms)) return "Recently updated";
+        var diffSec = Math.floor((Date.now() - ms) / 1000);
+        if (diffSec < 60 && diffSec >= -300) return "Updated just now";
+        if (diffSec < 3600 && diffSec >= 0) return "Updated " + Math.floor(diffSec / 60) + "m ago";
+        if (diffSec < 86400 && diffSec >= 0) return "Updated " + Math.floor(diffSec / 3600) + "h ago";
+        if (diffSec < 30 * 86400 && diffSec >= 0) return "Updated " + Math.floor(diffSec / 86400) + "d ago";
+        try {
+          var d = new Date(ms);
+          return "Updated " + d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+        } catch (_) {
+          return "Recently updated";
+        }
+      }
+
+      function formatNumber(n) {
+        try { return n.toLocaleString("en-US"); } catch (_) { return String(n); }
+      }
+
+      function updateThemeUI(theme) {
+        var isLight = theme === "light";
+        document.documentElement.setAttribute("data-theme", theme);
+        els.themeToggle.setAttribute("aria-pressed", isLight ? "true" : "false");
+        els.themeToggle.setAttribute("aria-label", isLight ? "Switch to dark mode" : "Switch to light mode");
+        els.sunIcon.style.display = isLight ? "none" : "block";
+        els.moonIcon.style.display = isLight ? "block" : "none";
+        var meta = document.getElementById("meta-theme-color");
+        if (meta) meta.setAttribute("content", isLight ? "#f6f8fc" : "#060913");
+      }
+
+      function initTheme() {
+        var current = document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+        updateThemeUI(current);
+        els.themeToggle.addEventListener("click", function () {
+          var next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
+          updateThemeUI(next);
+          try { localStorage.setItem("hk-theme", next); } catch (_) {}
+        });
+      }
+
+      function initMobileNav() {
+        function closeDrawer() {
+          els.mobileDrawer.classList.remove("open");
+          els.mobileBtn.setAttribute("aria-expanded", "false");
+        }
+        els.mobileBtn.addEventListener("click", function () {
+          var open = els.mobileDrawer.classList.toggle("open");
+          els.mobileBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        els.mobileDrawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", closeDrawer);
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") closeDrawer();
+        });
+      }
+
+      function setSyncStatus(mode, text) {
+        els.syncDot.className = "sync-dot" + (mode === "warn" ? " warn" : mode === "loading" ? " loading" : "");
+        els.syncText.textContent = text;
+      }
+
+      function showNotice(msg) {
+        if (!msg) {
+          els.apiNotice.classList.remove("visible");
+          els.apiNoticeText.textContent = "";
+          return;
+        }
+        els.apiNoticeText.textContent = msg;
+        els.apiNotice.classList.add("visible");
+      }
+
+      function getEligibleRepos() {
+        return state.allPublicRepos.filter(function (r) {
+          if (r.private || r.archived) return false;
+          if (r.name.toLowerCase() === PORTAL_REPO) return false;
+          if (!state.showForks && r.fork) return false;
+          return true;
+        });
+      }
+
+      function updateGlobalStats() {
+        var publicNonArchived = state.allPublicRepos.filter(function (r) { return !r.private && !r.archived; });
+        var totalStars = publicNonArchived.reduce(function (sum, r) { return sum + r.stargazers_count; }, 0);
+        if (!state.usingFallback) {
+          els.statRepos.textContent = formatNumber(publicNonArchived.length);
+        } else {
+          els.statRepos.textContent = String(Math.max(2, publicNonArchived.length));
+        }
+        els.statStars.textContent = formatNumber(totalStars);
+
+        var forkTotal = state.allPublicRepos.filter(function (r) {
+          return !r.private && !r.archived && r.name.toLowerCase() !== PORTAL_REPO && r.fork;
+        }).length;
+        els.forkCount.textContent = String(forkTotal);
+        els.toggleForks.hidden = forkTotal === 0;
+
+        var helix = state.allPublicRepos.find(function (r) { return r.name.toLowerCase() === "helixmcp"; });
+        if (helix) {
+          els.spotlightStars.textContent = formatNumber(helix.stargazers_count) + (helix.stargazers_count === 1 ? " star" : " stars");
+          els.spotlightForks.textContent = formatNumber(helix.forks_count) + (helix.forks_count === 1 ? " fork" : " forks");
+        }
+      }
+
+      function renderLanguagePills(eligible) {
+        var counts = {};
+        eligible.forEach(function (r) {
+          var key = r.language ? r.language : "Other";
+          counts[key] = (counts[key] || 0) + 1;
+        });
+
+        var langs = Object.keys(counts).sort(function (a, b) {
+          if (counts[b] !== counts[a]) return counts[b] - counts[a];
+          return a.localeCompare(b);
+        });
+
+        if (state.lang !== "all" && !langs.some(function (l) { return l.toLowerCase() === state.lang; })) {
+          state.lang = "all";
+        }
+
+        var frag = document.createDocumentFragment();
+        var allBtn = el("button", {
+          type: "button",
+          class: "filter-pill" + (state.lang === "all" ? " active" : ""),
+          "data-lang": "all",
+          "aria-pressed": state.lang === "all" ? "true" : "false"
+        });
+        allBtn.appendChild(el("span", null, "All"));
+        allBtn.appendChild(el("span", { class: "pill-count" }, String(eligible.length)));
+        frag.appendChild(allBtn);
+
+        langs.forEach(function (lang) {
+          var slug = lang.toLowerCase();
+          var active = state.lang === slug;
+          var btn = el("button", {
+            type: "button",
+            class: "filter-pill" + (active ? " active" : ""),
+            "data-lang": slug,
+            "aria-pressed": active ? "true" : "false"
+          });
+          var dot = el("span", { class: "lang-dot", "aria-hidden": "true" });
+          dot.style.backgroundColor = getLangColor(lang);
+          btn.appendChild(dot);
+          btn.appendChild(el("span", null, lang));
+          btn.appendChild(el("span", { class: "pill-count" }, String(counts[lang])));
+          frag.appendChild(btn);
+        });
+
+        while (els.pills.firstChild) els.pills.removeChild(els.pills.firstChild);
+        els.pills.appendChild(frag);
+      }
+
+      function buildRepoCard(repo) {
+        var override = REPO_OVERRIDES[repo.name.toLowerCase()] || {};
+        var isFeatured = Boolean(override.featured);
+        var card = el("article", {
+          class: "repo-card" + (isFeatured ? " featured-card" : ""),
+          "data-repo": repo.name
+        });
+
+        var top = el("div", { class: "repo-top" });
+        var titleWrap = el("div", { class: "repo-title-wrap" });
+        var nameRow = el("div", { class: "repo-name-row" });
+        var h3 = el("h3", { class: "repo-name" });
+        var sourceUrl = safeUrl(repo.html_url, "https://github.com/") || ("https://github.com/" + GITHUB_USER + "/" + encodeURIComponent(repo.name));
+        h3.appendChild(el("a", {
+          href: sourceUrl,
+          target: "_blank",
+          rel: "noopener noreferrer"
+        }, repo.name));
+        nameRow.appendChild(h3);
+
+        if (isFeatured) {
+          nameRow.appendChild(el("span", { class: "badge badge-emerald" }, "Featured"));
+        }
+        if (repo.fork) {
+          nameRow.appendChild(el("span", { class: "badge" }, "Fork"));
+        }
+        titleWrap.appendChild(nameRow);
+        top.appendChild(titleWrap);
+
+        if (repo.language) {
+          var langPill = el("span", { class: "repo-lang" });
+          var dot = el("span", { class: "lang-dot", "aria-hidden": "true" });
+          dot.style.backgroundColor = getLangColor(repo.language);
+          langPill.appendChild(dot);
+          langPill.appendChild(el("span", null, repo.language));
+          top.appendChild(langPill);
+        }
+        card.appendChild(top);
+
+        var descText = repo.description || "Open-source repository by " + GITHUB_USER + ".";
+        card.appendChild(el("p", { class: "repo-desc" }, descText));
+
+        var topics = Array.isArray(repo.topics) ? repo.topics.slice(0, 5) : [];
+        if (topics.length > 0) {
+          var topicsWrap = el("div", { class: "repo-topics", "aria-label": "Repository topics" });
+          topics.forEach(function (t) {
+            topicsWrap.appendChild(el("span", { class: "topic-pill" }, t));
+          });
+          card.appendChild(topicsWrap);
+        }
+
+        var metrics = el("div", { class: "repo-metrics" });
+        var starsItem = el("span", { class: "metric-item", title: "GitHub Stars" });
+        starsItem.appendChild(svgIcon("star"));
+        starsItem.appendChild(el("span", null, formatNumber(repo.stargazers_count)));
+        metrics.appendChild(starsItem);
+
+        var forksItem = el("span", { class: "metric-item", title: "Forks" });
+        forksItem.appendChild(svgIcon("fork"));
+        forksItem.appendChild(el("span", null, formatNumber(repo.forks_count)));
+        metrics.appendChild(forksItem);
+
+        var licItem = el("span", { class: "metric-item", title: "License" });
+        licItem.appendChild(svgIcon("license"));
+        licItem.appendChild(el("span", null, getLicenseLabel(repo)));
+        metrics.appendChild(licItem);
+
+        metrics.appendChild(el("span", { class: "metric-item" }, formatRelativeDate(repo.updated_at)));
+        card.appendChild(metrics);
+
+        var actions = el("div", { class: "repo-actions" });
+        var liveHome = safeUrl(repo.homepage || override.homepage || "");
+        if (liveHome) {
+          actions.appendChild(el("a", {
+            href: liveHome,
+            class: "btn btn-primary btn-sm"
+          }, "Live Site / Docs"));
+        }
+        actions.appendChild(el("a", {
+          href: sourceUrl + "/releases",
+          target: "_blank",
+          rel: "noopener noreferrer",
+          class: "btn btn-ghost btn-sm"
+        }, "Releases"));
+        actions.appendChild(el("a", {
+          href: sourceUrl,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          class: "btn btn-secondary btn-sm"
+        }, "View Source \u2192"));
+
+        card.appendChild(actions);
+        return card;
+      }
+
+      function buildFutureSlotCard() {
+        var aside = el("aside", { class: "future-slot", "aria-label": "Automatic repository sync slot" });
+        var iconWrap = el("div", { class: "future-slot-icon", "aria-hidden": "true" });
+        iconWrap.appendChild(svgIcon("plus"));
+        aside.appendChild(iconWrap);
+        aside.appendChild(el("h3", null, "More open-source tools appear here automatically"));
+        var p = el("p");
+        p.appendChild(document.createTextNode("This catalog pulls live metadata from "));
+        var apiCode = el("span", { class: "code-inline" });
+        apiCode.appendChild(document.createTextNode("api.github.com/"));
+        apiCode.appendChild(el("wbr"));
+        apiCode.appendChild(document.createTextNode("users/"));
+        apiCode.appendChild(el("wbr"));
+        apiCode.appendChild(document.createTextNode(GITHUB_USER + "/"));
+        apiCode.appendChild(el("wbr"));
+        apiCode.appendChild(document.createTextNode("repos"));
+        p.appendChild(apiCode);
+        p.appendChild(document.createTextNode(" and caches for 5 minutes. Publish a new public repository on GitHub and it renders in this grid with zero HTML edits."));
+        aside.appendChild(p);
+        var ctaWrap = el("div");
+        ctaWrap.appendChild(el("a", {
+          href: "https://github.com/" + GITHUB_USER + "?tab=repositories",
+          target: "_blank",
+          rel: "noopener noreferrer",
+          class: "btn btn-ghost btn-sm"
+        }, "View All on GitHub \u2192"));
+        aside.appendChild(ctaWrap);
+        return aside;
+      }
+
+      function renderProjects() {
+        var eligible = getEligibleRepos();
+        renderLanguagePills(eligible);
+
+        var query = state.search.trim().toLowerCase();
+        var filtered = eligible.filter(function (r) {
+          if (state.lang !== "all") {
+            var rl = (r.language || "Other").toLowerCase();
+            if (rl !== state.lang) return false;
+          }
+          if (query) {
+            var haystack = [
+              r.name,
+              r.description,
+              r.language,
+              (r.topics || []).join(" ")
+            ].join(" ").toLowerCase();
+            if (haystack.indexOf(query) === -1) return false;
+          }
+          return true;
+        });
+
+        filtered.sort(function (a, b) {
+          if (state.sort === "stars") {
+            if (b.stargazers_count !== a.stargazers_count) return b.stargazers_count - a.stargazers_count;
+          } else if (state.sort === "name") {
+            return a.name.localeCompare(b.name);
+          }
+          return (Date.parse(b.updated_at) || 0) - (Date.parse(a.updated_at) || 0);
+        });
+
+        els.grid.classList.toggle("grid-3col", filtered.length >= 3);
+
+        var frag = document.createDocumentFragment();
+        if (filtered.length === 0) {
+          var empty = el("div", { class: "empty-state" });
+          empty.appendChild(el("h3", null, "No matching projects found"));
+          empty.appendChild(el("p", null, "Try clearing your search query or switching back to all languages."));
+          var resetBtn = el("button", { type: "button", class: "btn btn-secondary btn-sm" }, "Reset Filters");
+          resetBtn.addEventListener("click", function () {
+            state.search = "";
+            state.lang = "all";
+            els.searchInput.value = "";
+            els.searchWrap.classList.remove("has-value");
+            renderProjects();
+          });
+          empty.appendChild(resetBtn);
+          frag.appendChild(empty);
+        } else {
+          filtered.forEach(function (repo) { frag.appendChild(buildRepoCard(repo)); });
+          if (filtered.length < 3 && !query && state.lang === "all") {
+            frag.appendChild(buildFutureSlotCard());
+          }
+        }
+
+        while (els.grid.firstChild) els.grid.removeChild(els.grid.firstChild);
+        els.grid.appendChild(frag);
+
+        var noun = eligible.length === 1 ? "project" : "projects";
+        els.resultsMeta.textContent = "Showing " + filtered.length + " of " + eligible.length + " " + noun;
+        updateGlobalStats();
+      }
+
+      function readCache() {
+        try {
+          var raw = sessionStorage.getItem(CACHE_KEY);
+          if (!raw) return null;
+          var parsed = JSON.parse(raw);
+          if (!parsed || !Array.isArray(parsed.repos) || typeof parsed.fetchedAt !== "number") return null;
+          if (Date.now() - parsed.fetchedAt > CACHE_TTL_MS) return null;
+          return parsed;
+        } catch (_) {
+          return null;
+        }
+      }
+
+      function writeCache(repos) {
+        try {
+          sessionStorage.setItem(CACHE_KEY, JSON.stringify({
+            fetchedAt: Date.now(),
+            repos: repos
+          }));
+        } catch (_) {}
+      }
+
+      function formatClock(ms) {
+        try {
+          return new Date(ms).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+        } catch (_) {
+          return "";
+        }
+      }
+
+      function loadRepositories(options) {
+        var force = Boolean(options && options.force);
+        showNotice("");
+
+        if (!force) {
+          var cached = readCache();
+          if (cached) {
+            state.allPublicRepos = cached.repos.map(sanitizeRepo).filter(Boolean);
+            state.usingFallback = false;
+            state.fetchedAt = cached.fetchedAt;
+            setSyncStatus("ok", "Synced live with github.com/" + GITHUB_USER + " \u00b7 cached " + formatClock(cached.fetchedAt));
+            renderProjects();
+            return;
+          }
+        }
+
+        els.refreshBtn.classList.add("spinning");
+        els.refreshBtn.disabled = true;
+        setSyncStatus("loading", "Refreshing from github.com/" + GITHUB_USER + "\u2026");
+
+        fetch(API_URL, {
+          headers: { Accept: "application/vnd.github+json" },
+          cache: force ? "no-store" : "default"
+        })
+          .then(function (res) {
+            if (res.status === 403 || res.status === 429) {
+              throw new Error("GitHub API rate limit reached (60 req/hr unauthenticated). Showing SSR snapshot.");
+            }
+            if (!res.ok) {
+              throw new Error("GitHub API responded with HTTP " + res.status + ". Showing SSR snapshot.");
+            }
+            return res.json();
+          })
+          .then(function (data) {
+            if (!Array.isArray(data)) throw new Error("Unexpected GitHub API payload.");
+            var cleaned = data.map(sanitizeRepo).filter(Boolean);
+            state.allPublicRepos = cleaned;
+            state.usingFallback = false;
+            state.fetchedAt = Date.now();
+            writeCache(cleaned);
+            setSyncStatus("ok", "Synced live with github.com/" + GITHUB_USER + " \u00b7 " + formatClock(state.fetchedAt));
+            renderProjects();
+          })
+          .catch(function (err) {
+            setSyncStatus("warn", "Offline / fallback snapshot \u00b7 HelixMCP");
+            showNotice(err && err.message ? err.message : "Could not reach GitHub right now. Showing pre-rendered project snapshot.");
+            renderProjects();
+          })
+          .finally(function () {
+            els.refreshBtn.classList.remove("spinning");
+            els.refreshBtn.disabled = false;
+          });
+      }
+
+      function bindControls() {
+        els.searchInput.addEventListener("input", function () {
+          state.search = els.searchInput.value;
+          els.searchWrap.classList.toggle("has-value", state.search.length > 0);
+          renderProjects();
+        });
+
+        els.searchClear.addEventListener("click", function () {
+          state.search = "";
+          els.searchInput.value = "";
+          els.searchWrap.classList.remove("has-value");
+          els.searchInput.focus();
+          renderProjects();
+        });
+
+        els.sortSelect.addEventListener("change", function () {
+          state.sort = els.sortSelect.value;
+          renderProjects();
+        });
+
+        els.pills.addEventListener("click", function (e) {
+          var btn = e.target.closest(".filter-pill");
+          if (!btn) return;
+          state.lang = btn.getAttribute("data-lang") || "all";
+          renderProjects();
+        });
+
+        els.toggleForks.addEventListener("click", function () {
+          state.showForks = !state.showForks;
+          els.toggleForks.classList.toggle("active", state.showForks);
+          els.toggleForks.setAttribute("aria-pressed", state.showForks ? "true" : "false");
+          renderProjects();
+        });
+
+        els.refreshBtn.addEventListener("click", function () {
+          loadRepositories({ force: true });
+        });
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+            var tag = document.activeElement ? document.activeElement.tagName : "";
+            if (tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT") {
+              e.preventDefault();
+              els.searchInput.focus();
+            }
+          }
+        });
+      }
+
+      initTheme();
+      initMobileNav();
+      bindControls();
+      renderProjects();
+      loadRepositories({ force: false });
+    })();
+  </script>
+</body>
+</html>
