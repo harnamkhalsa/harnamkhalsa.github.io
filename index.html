@@ -115,7 +115,7 @@
               "applicationSubCategory": "AI Infrastructure / Model Context Protocol",
               "operatingSystem": "Linux, macOS, Windows",
               "programmingLanguage": "Go",
-              "softwareVersion": "2.0.2",
+              "softwareVersion": "2.1.0",
               "license": "https://www.apache.org/licenses/LICENSE-2.0",
               "url": "https://harnamkhalsa.github.io/HelixMCP/",
               "codeRepository": "https://github.com/harnamkhalsa/HelixMCP",
@@ -1512,7 +1512,7 @@
             <div>
               <div class="spotlight-meta">
                 <span class="badge badge-emerald">Featured Project</span>
-                <span class="badge badge-cyan">v2.0.2</span>
+                <span id="helixmcp-version-badge" class="badge badge-cyan">v2.1.0</span>
                 <span class="badge badge-indigo">Apache-2.0</span>
               </div>
 
@@ -2495,11 +2495,27 @@
         });
       }
 
+      function syncFeaturedVersion() {
+        var badge = document.getElementById("helixmcp-version-badge");
+        if (!badge || typeof fetch !== "function") return;
+        fetch("https://api.github.com/repos/" + GITHUB_USER + "/HelixMCP/releases/latest", {
+          headers: { "Accept": "application/vnd.github+json" }
+        })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (rel) {
+            if (rel && typeof rel.tag_name === "string" && /^v[0-9]+\.[0-9]+\.[0-9]+/.test(rel.tag_name)) {
+              badge.textContent = rel.tag_name;
+            }
+          })
+          .catch(function () {});
+      }
+
       initTheme();
       initMobileNav();
       bindControls();
       renderProjects();
       loadRepositories({ force: false });
+      syncFeaturedVersion();
     })();
   </script>
 </body>

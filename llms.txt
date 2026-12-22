@@ -9,7 +9,7 @@
 
 ## Flagship Project
 
-### HelixMCP (`v2.0.2`)
+### HelixMCP (`v2.1.0`)
 - **Summary:** Universal, zero-dependency Pure-Go local MCP (Model Context Protocol) server (~11 MB RAM) connecting local codebases to Google Gemini Developer Mode, ChatGPT Connectors, Claude Integrations, Cursor, VS Code, and CLI AI agents in 10 seconds.
 - **Website & Documentation:** https://harnamkhalsa.github.io/HelixMCP/
 - **Source Code:** https://github.com/harnamkhalsa/HelixMCP
