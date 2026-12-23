@@ -1,6 +1,6 @@
-# Harnam Khalsa — Open-Source AI & Developer Tools Hub
+# Helix Labs — Open-Source AI & Systems
 
-> Official GitHub Pages developer portal and auto-syncing open-source catalog for **harnamkhalsa** (`https://github.com/harnamkhalsa`). Built for zero supply-chain bloat, local-first security, and open developer standards.
+> Official GitHub Pages portal and auto-syncing open-source catalog for **Helix Labs** (GitHub: `https://github.com/harnamkhalsa`). Built for zero supply-chain bloat, local-first security, and open developer standards.
 
 - **Portal URL:** https://harnamkhalsa.github.io/
 - **GitHub Profile:** https://github.com/harnamkhalsa
@@ -23,7 +23,7 @@
 
 ## How This Portal Stays Up to Date
 
-This hub dynamically queries the public GitHub REST API (`https://api.github.com/users/harnamkhalsa/repos?sort=updated&per_page=50`) with a 5-minute `sessionStorage` cache and a manual live refresh control. Every newly published public repository under `harnamkhalsa` appears automatically with live stars, forks, license, topics, language pills, release links, and live site buttons — while keeping full SSR fallback HTML for immediate rendering and search indexing.
+This hub dynamically queries the public GitHub REST API (`https://api.github.com/users/harnamkhalsa/repos?sort=updated&per_page=50`) with a 5-minute `sessionStorage` cache and a manual live refresh control. Every newly published public repository from Helix Labs appears automatically with live stars, forks, license, topics, language pills, release links, and live site buttons — while keeping full SSR fallback HTML for immediate rendering and search indexing.
 
 ## Engineering Principles
 

@@ -1,6 +1,6 @@
-# harnamkhalsa.github.io
+# Helix Labs — Open-Source AI & Systems
 
-Official open-source developer hub and auto-syncing projects portal for **[harnamkhalsa](https://github.com/harnamkhalsa)**.
+Official open-source AI & systems hub and auto-syncing projects portal for **Helix Labs** ([GitHub](https://github.com/harnamkhalsa)).
 
 **Live Portal:** https://harnamkhalsa.github.io/
 
